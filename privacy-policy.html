@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — GYM Body Tracker</title>
+<style>
+  :root { color-scheme: light dark; --fg:#1d1d22; --dim:#5b5b66; --bg:#fafafa; --card:#fff; --line:#e4e4ea; --acc:#e2552b; }
+  @media (prefers-color-scheme: dark) { :root { --fg:#ececf1; --dim:#a3a3ae; --bg:#141418; --card:#1d1d23; --line:#2c2c34; --acc:#ff8a5c; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:28px; line-height:1.25; margin:0 0 4px; }
+  h2 { font-size:19px; margin:28px 0 6px; }
+  p, li { color:var(--fg); }
+  .meta { color:var(--dim); font-size:14px; margin:0 0 20px; }
+  .lang { display:flex; gap:8px; margin:0 0 24px; }
+  .lang a { padding:6px 14px; border:1px solid var(--line); border-radius:12px; color:var(--fg); text-decoration:none; font-size:14px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:600; }
+  a { color:var(--acc); }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
+</style>
+</head>
+<body>
+<main>
+<div class="lang"><a href="#ru">Русский</a><a href="#en">English</a></div>
+
+<section id="ru" lang="ru">
+<h1>Политика конфиденциальности GYM Body Tracker</h1>
+<p class="meta">Действует с 3 декабря 2026 г. · Разработчик: Just OK · Контакт: justok.progs@gmail.com</p>
+
+<div class="box"><b>Кратко.</b> Ваши данные хранятся на вашем телефоне. У приложения нет собственного сервера, аналитики и трекеров. Данные уходят из телефона только когда вы сами пользуетесь онлайн-функцией (ИИ, поиск по штрихкоду, рецепты, копия в Google Диске) и рекламе Google AdMob в бесплатной версии. Мы не продаём ваши данные и не передаём данные о здоровье для рекламы.</div>
+
+<h2>1. Кто мы и к чему относится политика</h2>
+<p>Политика описывает Android-приложение GYM Body Tracker (пакет <code>com.justok.bodytracker</code>), учёт питания, воды, веса, сна, активности и тренировок. Ответственный за обработку данных — разработчик, указанный выше.</p>
+
+<h2>2. Какие данные обрабатываются</h2>
+<table>
+<tr><th>Данные</th><th>Где хранятся</th><th>Кому передаются</th></tr>
+<tr><td>Профиль: пол, возраст, рост, вес, цель</td><td>На телефоне</td><td>Сервису ИИ — только для составления программы зала по вашему запросу</td></tr>
+<tr><td>Дневник еды, вода, вес, замеры, сон, тренировки, программа и прогресс в зале, рецепты, свои продукты и их фото</td><td>На телефоне</td><td>Никому (кроме вашей копии в Google Диске, если вы её включили)</td></tr>
+<tr><td>Данные Health Connect (шаги, дистанция, калории, пульс, вес, тренировки, сон)</td><td>На телефоне</td><td>Никому</td></tr>
+<tr><td>Фото блюд и упаковок для распознавания</td><td>Временно на телефоне</td><td>Выбранному вами сервису ИИ</td></tr>
+<tr><td>Ваши ключи API сервисов ИИ</td><td>На телефоне и в вашей копии в Google Диске</td><td>Только самому сервису ИИ при запросе</td></tr>
+<tr><td>Имя, e-mail и фото аккаунта Google (если войти)</td><td>На телефоне</td><td>Никому; используются, чтобы показать подключённый аккаунт</td></tr>
+<tr><td>Рекламный идентификатор, IP-адрес, сведения об устройстве (бесплатная версия)</td><td>—</td><td>Google AdMob</td></tr>
+<tr><td>Статус подписки</td><td>На телефоне</td><td>Получается от Google Play</td></tr>
+</table>
+
+<h2>3. Health Connect</h2>
+<p>С вашего разрешения приложение <b>только читает</b> из Health Connect: шаги, дистанцию, активные и общие калории, пульс, вес, тренировки и сон; если вы включите автосинхронизацию — также в фоне. Данные используются только чтобы показать вашу активность, рассчитать норму калорий и записать тренировки. Приложение ничего не записывает в Health Connect.</p>
+<p>Данные Health Connect не используются для рекламы, не продаются, не передаются брокерам данных и третьим лицам и не используются для оценки кредитоспособности или страхования. Использование информации, полученной из Health Connect, соответствует <a href="https://support.google.com/googleplay/android-developer/answer/12991134">политике разрешений Health Connect</a>, включая требования об ограниченном использовании (Limited Use).</p>
+
+<h2>4. Функции ИИ</h2>
+<p>Распознавание блюд по фото, подбор рецептов и составление программы тренировок работают через сервис, ключ которого вы добавили сами: Google Gemini, OpenRouter или Groq. Перед первым запросом приложение спрашивает согласие. Отправляются только данные конкретного запроса: фото блюда или упаковки, текст запроса и ваши уточнения, а для программы зала — пол, возраст, рост, вес и цель. Запрос уходит прямо с телефона по вашему ключу. Обработку на стороне сервиса регулируют его условия и политика конфиденциальности; бесплатные тарифы могут использовать запросы для улучшения моделей. Не фотографируйте людей и документы. Без ключа и согласия функции ИИ не работают и ничего не отправляют.</p>
+
+<h2>5. Реклама</h2>
+<p>В бесплатной версии показываются баннеры Google AdMob на основных экранах и в списках и изредка — полноэкранная реклама при переходе между экранами. AdMob может использовать рекламный идентификатор устройства, IP-адрес (для приблизительного местоположения) и технические сведения об устройстве, чтобы показывать и оценивать рекламу. В ЕЭЗ, Великобритании, Швейцарии и ряде штатов США перед показом спрашивается согласие (Google User Messaging Platform); изменить выбор можно в «Профиль → Настройки рекламы». Рекламный идентификатор можно сбросить или удалить в настройках Android. Данные о здоровье, питании и тренировках в рекламу не передаются. С подпиской GYM Body Pro реклама не показывается и рекламный SDK не запускается. Подробнее: <a href="https://policies.google.com/technologies/partner-sites">как Google использует данные сайтов и приложений партнёров</a>.</p>
+
+<h2>6. Подписка</h2>
+<p>GYM Body Pro оформляется и управляется через Google Play. Приложение получает только статус подписки; платёжные данные остаются у Google. Отменить подписку можно в Google Play → Платежи и подписки.</p>
+
+<h2>7. Другие онлайн-сервисы</h2>
+<ul>
+<li><b>Open Food Facts</b> — поиск продукта по штрихкоду (передаётся только штрихкод).</li>
+<li><b>TheMealDB, DummyJSON</b> — каталоги рецептов (личные данные не передаются).</li>
+<li><b>Сканер штрихкодов сервисов Google Play</b> — считывает код на телефоне.</li>
+</ul>
+
+<h2>8. Аккаунт Google и копия в Google Диске (по желанию)</h2>
+<p>Если вы войдёте в аккаунт Google, копия ваших данных сохраняется в скрытой папке приложения на <b>вашем</b> Google Диске (доступ <code>drive.appdata</code>: другие приложения и сам разработчик её не видят). Выйти и удалить копию можно в «Профиль → Аккаунт Google».</p>
+
+<h2>9. Часы Amazfit (по желанию)</h2>
+<p>Если включить связь с часами, приложение держит небольшой сервер, доступный только внутри телефона (адрес 127.0.0.1). Через него приложение на часах (через приложение Zepp) получает программу тренировки и калории за день и присылает отмеченные подходы. В интернет при этом ничего не уходит. Связь выключена по умолчанию; выключайте её, если не пользуетесь часами.</p>
+
+<h2>10. Разрешения</h2>
+<p>Уведомления — таймер отдыха и новые тренировки; «Будильники и напоминания» — сигнал конца отдыха вовремя; Health Connect — см. раздел 3; работа в фоне — связь с часами и автосинхронизация; интернет — онлайн-функции выше. Камера, галерея и сканер штрихкодов работают через системные окна без отдельных разрешений.</p>
+
+<h2>11. Защита данных</h2>
+<p>Данные хранятся в закрытом хранилище приложения, недоступном другим приложениям. Все сетевые запросы идут по HTTPS. Ключи ИИ не записываются в файлы резервных копий, которые вы сохраняете в папку.</p>
+
+<h2>12. Хранение и удаление</h2>
+<p>Данные хранятся на телефоне, пока вы их не удалите или не удалите приложение. Копия в Google Диске хранится, пока вы не удалите её в приложении или в настройках Google Диска («Управление приложениями»). Вы можете в любой момент отозвать разрешения в настройках Android, удалить ключи ИИ, выйти из аккаунта, выгрузить данные в файл и удалить всё вместе с приложением. По вопросам о данных пишите на justok.progs@gmail.com.</p>
+
+<h2>13. Не медицинская консультация</h2>
+<p>Нормы калорий и нутриентов, программы тренировок и ответы ИИ — ориентировочные расчёты для фитнеса, а не медицинские рекомендации. При заболеваниях, беременности и до 18 лет посоветуйтесь с врачом, прежде чем менять питание или тренировки.</p>
+
+<h2>14. Дети</h2>
+<p>Приложение не предназначено для детей младше 13 лет, и мы сознательно не собираем их данные.</p>
+
+<h2>15. Изменения политики</h2>
+<p>При изменении политики мы обновим эту страницу и дату вверху; о существенных изменениях сообщим в приложении.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>GYM Body Tracker Privacy Policy</h1>
+<p class="meta">Effective 3 December 2026 · Developer: Just OK · Contact: justok.progs@gmail.com</p>
+
+<div class="box"><b>In short.</b> Your data stays on your phone. The app has no server of its own, no analytics and no trackers. Data leaves the phone only when you use an online feature yourself (AI, barcode lookup, recipes, Google Drive copy) and for Google AdMob ads in the free version. We do not sell your data and never use health data for advertising.</div>
+
+<h2>1. Who we are and scope</h2>
+<p>This policy covers the Android app GYM Body Tracker (package <code>com.justok.bodytracker</code>), a tracker for food, water, weight, sleep, activity and gym workouts. The data controller is the developer named above.</p>
+
+<h2>2. Data we process</h2>
+<table>
+<tr><th>Data</th><th>Stored</th><th>Shared with</th></tr>
+<tr><td>Profile: sex, age, height, weight, goal</td><td>On the phone</td><td>The AI service — only to build a gym programme you request</td></tr>
+<tr><td>Food diary, water, weight, sleep, workouts, gym programme and progress, recipes, your products and pictures</td><td>On the phone</td><td>Nobody (except your own Google Drive copy, if enabled)</td></tr>
+<tr><td>Health Connect data (steps, distance, calories, heart rate, weight, exercise, sleep)</td><td>On the phone</td><td>Nobody</td></tr>
+<tr><td>Photos of dishes and packages for recognition</td><td>Temporarily on the phone</td><td>The AI service you chose</td></tr>
+<tr><td>Your AI service API keys</td><td>On the phone and in your Google Drive copy</td><td>Only the AI service itself, with each request</td></tr>
+<tr><td>Google account name, e-mail and photo (if you sign in)</td><td>On the phone</td><td>Nobody; used to show the connected account</td></tr>
+<tr><td>Advertising ID, IP address, device information (free version)</td><td>—</td><td>Google AdMob</td></tr>
+<tr><td>Subscription status</td><td>On the phone</td><td>Received from Google Play</td></tr>
+</table>
+
+<h2>3. Health Connect</h2>
+<p>With your permission the app <b>only reads</b> from Health Connect: steps, distance, active and total calories, heart rate, weight, exercise sessions and sleep; in the background too if you turn on auto-sync. It is used only to show your activity, calculate your calorie target and record workouts. The app writes nothing to Health Connect.</p>
+<p>Health Connect data is not used for advertising, is not sold, is not shared with data brokers or other third parties, and is not used for creditworthiness or insurance purposes. Use of information received from Health Connect adheres to the <a href="https://support.google.com/googleplay/android-developer/answer/12991134">Health Connect Permissions policy</a>, including the Limited Use requirements.</p>
+
+<h2>4. AI features</h2>
+<p>Food photo recognition, recipe suggestions and workout programmes use the service whose key you added yourself: Google Gemini, OpenRouter or Groq. The app asks for consent before the first request. Only the data of that request is sent: the photo of a dish or package, the request text and your notes, and for a gym programme — sex, age, height, weight and goal. The request goes straight from your phone under your own key; its processing is governed by that service's terms and privacy policy (free tiers may use requests to improve models). Do not photograph people or documents. Without a key and consent, AI features send nothing.</p>
+
+<h2>5. Advertising</h2>
+<p>The free version shows Google AdMob banners on the main screens and in lists and, occasionally, a full-screen ad between screens. AdMob may use the advertising ID, IP address (for approximate location) and technical device information to serve and measure ads. In the EEA, UK, Switzerland and some US states you are asked for consent first (Google User Messaging Platform); change it in Profile → Ad settings. You can reset or delete the advertising ID in Android settings. Health, food and workout data is never passed to advertising. With GYM Body Pro no ads are shown and the ad SDK is not started. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a>.</p>
+
+<h2>6. Subscription</h2>
+<p>GYM Body Pro is purchased and managed through Google Play. The app only receives the subscription status; payment details stay with Google. Cancel any time in Google Play → Payments &amp; subscriptions.</p>
+
+<h2>7. Other online services</h2>
+<ul>
+<li><b>Open Food Facts</b> — product lookup by barcode (only the barcode is sent).</li>
+<li><b>TheMealDB, DummyJSON</b> — recipe catalogues (no personal data).</li>
+<li><b>Google Play services barcode scanner</b> — reads the code on the phone.</li>
+</ul>
+
+<h2>8. Google account and Google Drive copy (optional)</h2>
+<p>If you sign in with Google, a copy of your data is saved in the hidden app folder of <b>your</b> Google Drive (<code>drive.appdata</code> scope: neither other apps nor the developer can see it). Sign out and delete the copy in Profile → Google account.</p>
+
+<h2>9. Amazfit watch (optional)</h2>
+<p>If you turn on the watch link, the app runs a small server reachable only inside the phone (127.0.0.1). Through it the watch app, via the Zepp app, receives your workout programme and today's calories and sends back completed sets. Nothing goes to the internet. The link is off by default; turn it off when you do not use the watch.</p>
+
+<h2>10. Permissions</h2>
+<p>Notifications — rest timer and new workouts; Alarms &amp; reminders — on-time end-of-rest signal; Health Connect — see section 3; background work — watch link and auto-sync; internet — the online features above. Camera, gallery and barcode scanning use system screens without separate permissions.</p>
+
+<h2>11. Security</h2>
+<p>Data is kept in the app's private storage, inaccessible to other apps. All network requests use HTTPS. AI keys are not written to backup files you save to a folder.</p>
+
+<h2>12. Retention and deletion</h2>
+<p>Data stays on the phone until you delete it or uninstall the app. The Google Drive copy is kept until you delete it in the app or in Google Drive settings (Manage apps). At any time you can revoke permissions in Android settings, delete AI keys, sign out, export your data to a file and delete everything by uninstalling the app. Questions about your data: justok.progs@gmail.com.</p>
+
+<h2>13. Not medical advice</h2>
+<p>Calorie and nutrient targets, workout programmes and AI answers are estimates for general fitness, not medical advice. If you have a health condition, are pregnant or under 18, consult a doctor before changing your diet or training.</p>
+
+<h2>14. Children</h2>
+<p>The app is not intended for children under 13 and we do not knowingly collect their data.</p>
+
+<h2>15. Changes</h2>
+<p>If this policy changes, we will update this page and the date at the top; significant changes will be announced in the app.</p>
+</section>
+</main>
+</body>
+</html>
